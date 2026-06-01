@@ -26,7 +26,11 @@ public class Persona {
     }
 
     public int getCriterioOrdenamiento() {
-        return 0;
+        int valorNombre = 0;
+        for (int i = 0; i < nombre.length(); i++) {
+            valorNombre += nombre.charAt(i);
+        }
+        return (edad * 100000) + valorNombre;
     }
 
     @Override

@@ -55,6 +55,10 @@ public class Resultado {
         this.tiempoMillis = tiempoMillis;
     }
 
+    public void imprimir() {
+        System.out.printf("%s | %s | %d | %.3f ms%n", escenario, algoritmo, sample, tiempoMillis);
+    }
+
     @Override
     public String toString() {
         return "Resultado [algoritmo=" + algoritmo + ", escenario=" + escenario + ", sample=" + sample + ", tiempoNano="
